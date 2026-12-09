@@ -2,6 +2,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub;Just+coding+and+creating;Stay+alive+%E2%9C%A8" /><br/><img src="https://komarev.com/ghpvc/?username=ainulrizki&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS" /></div>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=ainulrizki&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" /><br/><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ainulrizki&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" /></div>---
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=ainulrizki&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" /><br/><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ainulrizki&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" /></div>
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
